@@ -1,4 +1,19 @@
 {
 "base_url": "http://panel.pterodactyl1.biz.id:2692",
-"ws_url": "ws://panel.pterodactyl1.biz.id:2692"
-}
+"firebase": {
+  "apiKey": "AIzaSyCGz_ImJqvkzsdPUrio5qPV5toRqredVJw",
+  "appId": "1:297276509329:android:5878692d7e6d217215c330",
+  "messagingSenderId": "297276509329",
+  "projectId": "revolker-x-annihilator",
+  "storageBucket": "revolker-x-annihilator.firebasestorage.app"
+},
+"update": {
+    "enabled": true,
+    "version": "2.0.0",
+    "apk_url": "https://www.mediafire.com/file/dly8413vx1ucz7p/app-release.apk/file",
+    "force": false,
+    "changelog": "Versi terbaru aplikasi."
+  }
+}  
+  
+
