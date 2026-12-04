@@ -1,5 +1,5 @@
 {
-"base_url": "http://panel.pterodactyl1.biz.id:2692",
+"base_url": "http://respanel-zryo-ilegalpublic.r-cloud.my.id:2108",
 "firebase": {
   "apiKey": "AIzaSyCGz_ImJqvkzsdPUrio5qPV5toRqredVJw",
   "appId": "1:297276509329:android:5878692d7e6d217215c330",
@@ -9,7 +9,7 @@
 },
 "update": {
     "enabled": true,
-    "version": "2.0.0",
+    "version": "1.0.0",
     "apk_url": "https://www.mediafire.com/file/dly8413vx1ucz7p/app-release.apk/file",
     "force": false,
     "changelog": "Versi terbaru aplikasi."
