@@ -1,12 +1,12 @@
 
 {
-  "base_url": "http://drakxxy1.smasnug.web.id:2684",
+  "base_url": "http://michelle.jkt48node.id:3188",
 
   "update": {
     "enabled": true,
     "version": "1.5.2",
     "build_number": 3,
-    "apk_url": "http://drakxxy1.smasnug.web.id:2684/updates/latest.apk",
+    "apk_url": "http://michelle.jkt48node.id:3188/updates/latest.apk",
     "force": false,
     "changelog": "Update REVOLKER'X ANNIHILATOR 1.5.2.\nPerbaikan bug dan peningkatan stabilitas sistem.\nOptimasi performa aplikasi."
   }
