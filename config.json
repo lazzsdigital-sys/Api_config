@@ -1,19 +1,13 @@
-{
-"base_url": "http://drakxxy1.smasnug.web.id:2684",
-"firebase": {
-  "apiKey": "AIzaSyCGz_ImJqvkzsdPUrio5qPV5toRqredVJw",
-  "appId": "1:297276509329:android:5878692d7e6d217215c330",
-  "messagingSenderId": "297276509329",
-  "projectId": "revolker-x-annihilator",
-  "storageBucket": "revolker-x-annihilator.firebasestorage.app"
-},
-"update": {
-    "enabled": true,
-    "version": "1.0.0",
-    "apk_url": "https://www.mediafire.com/file/dly8413vx1ucz7p/app-release.apk/file",
-    "force": false,
-    "changelog": "Versi terbaru aplikasi."
-  }
-}  
-  
 
+{
+  "base_url": "http://drakxxy1.smasnug.web.id:2684",
+
+  "update": {
+    "enabled": true,
+    "version": "1.5.2",
+    "build_number": 3,
+    "apk_url": "http://drakxxy1.smasnug.web.id:2684/updates/latest.apk",
+    "force": false,
+    "changelog": "Update REVOLKER'X ANNIHILATOR 1.5.2.\nPerbaikan bug dan peningkatan stabilitas sistem.\nOptimasi performa aplikasi."
+  }
+}
